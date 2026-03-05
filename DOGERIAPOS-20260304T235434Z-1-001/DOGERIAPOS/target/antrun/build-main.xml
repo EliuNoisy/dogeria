@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <copy file="target/DOGERIAPOS-1.0-SNAPSHOT-jar-with-dependencies.jar" tofile="C:\Users\ayonm\Downloads\DOGERIAPOS-20260304T235434Z-1-001\DOGERIAPOS/DOGERIAPOS.jar" />
+  </target>
+</project>
